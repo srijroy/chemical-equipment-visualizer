@@ -1,0 +1,27 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump-1,Pump,120,5.2,110
+Pump-2,Pump,115,5.0,108
+Pump-3,Pump,125,5.5,112
+Compressor-1,Compressor,95,8.4,95
+Compressor-2,Compressor,100,8.8,98
+Compressor-3,Compressor,90,8.2,92
+Valve-1,Valve,60,4.1,105
+Valve-2,Valve,65,4.3,107
+Valve-3,Valve,58,4.0,103
+Heat-Exchanger-1,Heat Exchanger,150,6.5,130
+Heat-Exchanger-2,Heat Exchanger,155,6.8,135
+Heat-Exchanger-3,Heat Exchanger,148,6.3,128
+Reactor-1,Reactor,80,12.3,200
+Reactor-2,Reactor,85,12.8,205
+Reactor-3,Reactor,78,12.0,198
+Turbine-1,Turbine,200,15.2,180
+Turbine-2,Turbine,205,15.5,185
+Turbine-3,Turbine,198,15.0,178
+Mixer-1,Mixer,90,3.2,75
+Mixer-2,Mixer,95,3.5,78
+Mixer-3,Mixer,88,3.0,73
+Separator-1,Separator,110,7.1,120
+Separator-2,Separator,115,7.4,125
+Separator-3,Separator,108,6.9,118
+Distillation-Column-1,Distillation Column,140,10.5,165
+Distillation-Column-2,Distillation Column,145,10.8,170
